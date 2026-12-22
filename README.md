@@ -1,1 +1,0 @@
-# GX-Technology-Edit
